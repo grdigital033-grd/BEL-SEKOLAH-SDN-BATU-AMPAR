@@ -59,8 +59,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap justify-between items-center gap-4">
             <!-- School Info & Logo -->
             <div class="flex items-center gap-3">
-                <div id="schoolLogoContainer" class="w-12 h-12 bg-white/10 dark:bg-white/5 backdrop-blur rounded-xl p-1.5 border border-white/20 flex items-center justify-center shadow-inner overflow-hidden">
-                    <img id="headerLogoImg" src="https://placehold.co/100x100/0284c7/ffffff?text=SDN" alt="Logo Sekolah" class="w-full h-full object-contain" onerror="this.src='https://placehold.co/100x100/0284c7/ffffff?text=SDN'">
+                <div id="schoolLogoContainer" class="w-12 h-12 bg-white/15 dark:bg-white/10 backdrop-blur rounded-xl p-1 border border-white/25 flex items-center justify-center shadow-inner overflow-hidden shrink-0">
+                    <img id="headerLogoImg" src="https://placehold.co/100x100/991b1b/ffffff?text=SDN" alt="Logo SD Negeri Batu Ampar" class="w-full h-full object-contain drop-shadow">
                 </div>
                 <div>
                     <h1 id="headerSchoolName" class="text-lg sm:text-xl font-bold tracking-wide leading-tight">SD NEGERI BATU AMPAR</h1>
@@ -202,16 +202,19 @@
                         
                         <!-- Chime Sound Type Selector -->
                         <div class="space-y-2.5">
-                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">Pilihan Nada Awal Bel (7 Variasi):</label>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">Pilihan Nada Awal Bel (Realistis & Sejenis):</label>
                             <div class="flex gap-2">
                                 <select id="quickChimeSelect" class="w-full bg-slate-50 dark:bg-slate-700 border border-slate-300 dark:border-slate-600 rounded-xl px-3 py-2 text-sm font-medium focus:ring-2 focus:ring-indigo-500">
-                                    <option value="tingtong">1. Ting Tong Classic (Lonceng Kristal)</option>
-                                    <option value="dingdong">2. Ding Dong Harmony (4 Nada Bandara)</option>
-                                    <option value="westminster">3. Westminster Chime (Lonceng Jam Klasik)</option>
-                                    <option value="xylophone">4. Xylophone Ceria (Semangat Anak SD)</option>
-                                    <option value="kring">5. Kring Bel Listrik Sekolah</option>
-                                    <option value="whistle">6. Peluit / Pluit Olahraga (Trill)</option>
-                                    <option value="siren">7. Sirene Alarm Darurat (Hi-Lo)</option>
+                                    <option value="tingtong">1. Ting Tong Lonceng Meja (Desk Bell Ting!)</option>
+                                    <option value="dingdong">2. Ding Dong 4 Nada (Airport / Mall Chime)</option>
+                                    <option value="kring">3. Kring Lonceng Listrik Sekolah (Electric Bell)</option>
+                                    <option value="airport3">4. Ding Dong 3 Nada (Stasiun / Informasi)</option>
+                                    <option value="hotelbell">5. Lonceng Resepsionis Ganda (Ting-Ting!)</option>
+                                    <option value="westminster">6. Lonceng Menara Jam (Westminster Chime)</option>
+                                    <option value="xylophone">7. Xylophone Ceria (Anak SD)</option>
+                                    <option value="trumpet">8. Terompet Fanfare (Apel & Upacara)</option>
+                                    <option value="orchestra">9. Orkestra Simfoni (Pulang Sekolah)</option>
+                                    <option value="siren">10. Sirene Alarm Darurat (Hi-Lo)</option>
                                 </select>
                                 <button onclick="previewSelectedChimeOnly()" class="bg-indigo-100 hover:bg-indigo-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-indigo-700 dark:text-indigo-300 px-3 py-2 rounded-xl font-bold text-xs transition shrink-0 flex items-center gap-1" title="Dengarkan Nada Bel Saja">
                                     <i class="fa-solid fa-music"></i> Nada
@@ -459,8 +462,8 @@
                     <div>
                         <label class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1">Logo Sekolah (Upload / File Gambar):</label>
                         <div class="flex items-center gap-4">
-                            <div class="w-16 h-16 rounded-xl border border-slate-300 dark:border-slate-600 p-1 flex items-center justify-center bg-slate-50 dark:bg-slate-700 overflow-hidden">
-                                <img id="previewLogo" src="https://placehold.co/100x100/0284c7/ffffff?text=SDN" alt="Preview" class="w-full h-full object-contain">
+                            <div class="w-16 h-16 rounded-xl border border-slate-300 dark:border-slate-600 p-1 flex items-center justify-center bg-slate-50 dark:bg-slate-700 overflow-hidden shrink-0">
+                                <img id="previewLogo" src="https://placehold.co/100x100/991b1b/ffffff?text=SDN" alt="Preview Logo Sekolah" class="w-full h-full object-contain">
                             </div>
                             <input type="file" id="inputSchoolLogo" accept="image/*" onchange="handleLogoUpload(event)" class="text-xs text-slate-500 file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100 dark:file:bg-slate-700 dark:file:text-slate-200">
                         </div>
@@ -525,13 +528,16 @@
                 <div>
                     <label class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1">Suara Pembuka Bel:</label>
                     <select id="formChime" class="w-full bg-slate-50 dark:bg-slate-700 border border-slate-300 dark:border-slate-600 rounded-xl px-3.5 py-2 text-sm font-medium focus:ring-2 focus:ring-indigo-500">
-                        <option value="tingtong">Ting Tong Classic (Lonceng Kristal)</option>
-                        <option value="dingdong">Ding Dong Harmony (4 Nada Bandara)</option>
-                        <option value="westminster">Westminster Chime (Lonceng Jam Klasik)</option>
-                        <option value="xylophone">Xylophone Ceria (Semangat Anak SD)</option>
-                        <option value="kring">Kring Bel Listrik</option>
-                        <option value="whistle">Peluit / Pluit Olahraga</option>
-                        <option value="siren">Sirene Alarm Darurat</option>
+                        <option value="tingtong">1. Ting Tong Lonceng Meja (Desk Bell Ting!)</option>
+                        <option value="dingdong">2. Ding Dong 4 Nada (Airport / Mall Chime)</option>
+                        <option value="kring">3. Kring Lonceng Listrik Sekolah (Electric Bell)</option>
+                        <option value="airport3">4. Ding Dong 3 Nada (Stasiun / Informasi)</option>
+                        <option value="hotelbell">5. Lonceng Resepsionis Ganda (Ting-Ting!)</option>
+                        <option value="westminster">6. Lonceng Menara Jam (Westminster Chime)</option>
+                        <option value="xylophone">7. Xylophone Ceria (Anak SD)</option>
+                        <option value="trumpet">8. Terompet Fanfare (Apel & Upacara)</option>
+                        <option value="orchestra">9. Orkestra Simfoni (Pulang Sekolah)</option>
+                        <option value="siren">10. Sirene Alarm Darurat (Hi-Lo)</option>
                     </select>
                 </div>
 
@@ -588,13 +594,16 @@
                 <div>
                     <label class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1">Suara Pembuka Bel:</label>
                     <select id="manualChimeSelect" class="w-full bg-slate-50 dark:bg-slate-700 border border-slate-300 dark:border-slate-600 rounded-xl px-3.5 py-2 text-sm font-medium focus:ring-2 focus:ring-indigo-500">
-                        <option value="tingtong">Ting Tong Classic (Lonceng Kristal)</option>
-                        <option value="dingdong">Ding Dong Harmony (4 Nada Bandara)</option>
-                        <option value="westminster">Westminster Chime (Lonceng Jam Klasik)</option>
-                        <option value="xylophone">Xylophone Ceria (Semangat Anak SD)</option>
-                        <option value="kring">Kring Bel Listrik / Alarm</option>
-                        <option value="whistle">Peluit / Pluit Olahraga</option>
-                        <option value="siren">Sirene Alarm Darurat</option>
+                        <option value="tingtong">1. Ting Tong Lonceng Meja (Desk Bell Ting!)</option>
+                        <option value="dingdong">2. Ding Dong 4 Nada (Airport / Mall Chime)</option>
+                        <option value="kring">3. Kring Lonceng Listrik Sekolah (Electric Bell)</option>
+                        <option value="airport3">4. Ding Dong 3 Nada (Stasiun / Informasi)</option>
+                        <option value="hotelbell">5. Lonceng Resepsionis Ganda (Ting-Ting!)</option>
+                        <option value="westminster">6. Lonceng Menara Jam (Westminster Chime)</option>
+                        <option value="xylophone">7. Xylophone Ceria (Anak SD)</option>
+                        <option value="trumpet">8. Terompet Fanfare (Apel & Upacara)</option>
+                        <option value="orchestra">9. Orkestra Simfoni (Pulang Sekolah)</option>
+                        <option value="siren">10. Sirene Alarm Darurat (Hi-Lo)</option>
                     </select>
                 </div>
 
@@ -623,7 +632,55 @@
            STATE & CONFIGURATION MANAGEMENT
            ========================================================================== */
         const DEFAULT_SCHOOL_NAME = "SD NEGERI BATU AMPAR";
-        const DEFAULT_LOGO = "https://placehold.co/100x100/0284c7/ffffff?text=SDN";
+        // High-precision SVG vector recreation of Logo SDN Batu Ampar - Kabupaten Tanah Bumbu
+        const DEFAULT_LOGO_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440">
+            <defs>
+                <path id="curveTop" d="M 85,165 A 125,115 0 0,1 315,165" />
+                <linearGradient id="mountainGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#86efac"/>
+                    <stop offset="50%" stop-color="#4ade80"/>
+                    <stop offset="100%" stop-color="#15803d"/>
+                </linearGradient>
+            </defs>
+            <!-- Outer Crimson Shield Border -->
+            <path d="M 45,65 L 200,20 L 355,65 L 355,250 C 355,335 280,388 200,422 C 120,388 45,335 45,250 Z" fill="#991b1b"/>
+            <!-- Black Inner Frame -->
+            <path d="M 56,74 L 200,32 L 344,74 L 344,248 C 344,326 274,376 200,408 C 126,376 56,326 56,248 Z" fill="#09090b"/>
+            <!-- Inner Crimson Shield Body -->
+            <path d="M 65,81 L 200,42 L 335,81 L 335,245 C 335,318 269,365 200,396 C 131,365 65,318 65,245 Z" fill="#991b1b"/>
+            <!-- Curved Header Text: KABUPATEN TANAH BUMBU -->
+            <text fill="#ffffff" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="22.5" letter-spacing="1.2">
+                <textPath href="#curveTop" startOffset="50%" text-anchor="middle">KABUPATEN TANAH BUMBU</textPath>
+            </text>
+            <!-- Open Book Emblem (White, Light Blue & Green Pages) -->
+            <g transform="translate(200, 185)">
+                <!-- Left Pages -->
+                <path d="M 0,0 C -22,-12 -46,-10 -65,-4 L -72,-35 C -50,-42 -22,-40 0,-22 Z" fill="#ffffff"/>
+                <path d="M 0,0 C -20,-15 -42,-16 -58,-12 L -64,-45 C -44,-50 -20,-45 0,-22 Z" fill="#38bdf8"/>
+                <path d="M 0,0 C -18,-18 -38,-22 -52,-20 L -56,-55 C -38,-58 -18,-48 0,-22 Z" fill="#16a34a"/>
+                <path d="M -12,-14 L -48,-22 M -14,-26 L -50,-36 M -16,-38 L -52,-48" stroke="#991b1b" stroke-width="3" stroke-linecap="round"/>
+                <!-- Right Pages -->
+                <path d="M 0,0 C 22,-12 46,-10 65,-4 L 72,-35 C 50,-42 22,-40 0,-22 Z" fill="#ffffff"/>
+                <path d="M 0,0 C 20,-15 42,-16 58,-12 L 64,-45 C 44,-50 20,-45 0,-22 Z" fill="#38bdf8"/>
+                <path d="M 0,0 C 18,-18 38,-22 52,-20 L 56,-55 C 38,-58 18,-48 0,-22 Z" fill="#16a34a"/>
+                <path d="M 12,-14 L 48,-22 M 14,-26 L 50,-36 M 16,-38 L 52,-48" stroke="#991b1b" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <!-- Three Green Mountain Peaks -->
+            <path d="M 78,255 L 142,202 L 178,225 L 200,185 L 245,222 L 265,208 L 315,255 Z" fill="url(#mountainGrad)" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M 200,185 L 188,222 L 218,255 L 130,255 Z" fill="#bbf7d0" opacity="0.55"/>
+            <path d="M 142,202 L 155,225 L 125,255 L 78,255 Z" fill="#dcfce7" opacity="0.5"/>
+            <!-- Winding River with Stones -->
+            <path d="M 182,256 C 215,262 238,274 202,288 C 165,302 152,315 205,326 C 242,334 228,348 188,354 L 222,354 C 254,346 258,328 218,318 C 178,308 186,298 222,285 C 252,272 232,258 195,256 Z" fill="#ffffff" stroke="#09090b" stroke-width="2"/>
+            <ellipse cx="226" cy="278" rx="8" ry="5" fill="#71717a" stroke="#27272a" stroke-width="1.5"/>
+            <ellipse cx="195" cy="318" rx="9" ry="5.5" fill="#71717a" stroke="#27272a" stroke-width="1.5"/>
+            <ellipse cx="222" cy="342" rx="7" ry="4" fill="#71717a" stroke="#27272a" stroke-width="1.5"/>
+            <!-- Bottom White Ribbon Banner -->
+            <path d="M 52,330 L 96,338 L 92,374 L 46,364 L 62,348 Z" fill="#ffffff" stroke="#450a0a" stroke-width="2.5"/>
+            <path d="M 348,330 L 304,338 L 308,374 L 354,364 L 338,348 Z" fill="#ffffff" stroke="#450a0a" stroke-width="2.5"/>
+            <path d="M 88,326 Q 200,348 312,326 L 316,374 Q 200,396 84,374 Z" fill="#ffffff" stroke="#450a0a" stroke-width="3"/>
+            <text x="200" y="366" fill="#7f1d1d" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="25" text-anchor="middle" letter-spacing="0.8">SDN BATU AMPAR</text>
+        </svg>`;
+        const DEFAULT_LOGO = `data:image/svg+xml;utf8,${encodeURIComponent(DEFAULT_LOGO_SVG)}`;
         const apiKey = ""; // Built-in runtime API environment
 
         let currentTab = 'beranda';
@@ -651,16 +708,16 @@
             { id: 's4', title: 'Panggilan Apel Pagi', text: 'Perhatian Kepada Seluruh Murid SD Negeri Batu Ampar. Segera berkumpul di halaman sekolah untuk mengikuti apel pagi.' }
         ];
 
-        // Default 10 Manual Buttons Setup
+        // Default 10 Manual Buttons Setup (Mapped to the 3 requested bell types & matching variations)
         const defaultManualButtons = [
-            { id: 1, color: 'from-blue-600 to-indigo-700', icon: 'fa-door-open', label: 'Masuk Kelas', text: 'Saatnya masuk ke dalam kelas. rapikan barisan dan berdoa bersama.', chime: 'westminster' },
-            { id: 2, color: 'from-emerald-500 to-teal-700', icon: 'fa-mug-hot', label: 'Istirahat 1', text: 'Waktu Istirahat Pertama telah tiba. manfaatkan waktu dengan sebaik-baiknya', chime: 'xylophone' },
-            { id: 3, color: 'from-amber-500 to-orange-600', icon: 'fa-utensils', label: 'Makan Gratis (MBG)', text: 'Saatnya MBG. MBG Makan Bergizi Gratis', chime: 'dingdong' },
-            { id: 4, color: 'from-cyan-600 to-blue-700', icon: 'fa-book-open', label: 'Masuk Kembali', text: 'Masuk Kembali. selamat belajar dan tetap semangat', chime: 'tingtong' },
-            { id: 5, color: 'from-pink-500 to-rose-600', icon: 'fa-face-smile', label: 'Istirahat 2', text: 'Saatnya Istirahat Kedua. tetap bahagia dan jangan lupa senyum semangatnya.', chime: 'xylophone' },
-            { id: 6, color: 'from-purple-600 to-indigo-800', icon: 'fa-house-user', label: 'Pulang Sekolah', text: 'Pelajaran Telah Selesai. Waktunya pulang, Ayah dan Ibu menunggu di rumah dan hati-hati dijalan', chime: 'westminster' },
-            { id: 7, color: 'from-violet-600 to-purple-800', icon: 'fa-users', label: 'Kumpul Lapangan', text: 'Murid murid diharapkan kumpul dilapangan segera mungkin.', chime: 'whistle' },
-            { id: 8, color: 'from-teal-600 to-emerald-800', icon: 'fa-mosque', label: 'Shalat Zuhur', text: 'Saatnya persiapan Shalat Zuhur Berjamaan. Murid Kelas 4 sampai 6 diharapkan segera ke Musola Sekolah.', chime: 'dingdong' },
+            { id: 1, color: 'from-blue-600 to-indigo-700', icon: 'fa-door-open', label: 'Masuk Kelas', text: 'Saatnya masuk ke dalam kelas. rapikan barisan dan berdoa bersama.', chime: 'kring' },
+            { id: 2, color: 'from-emerald-500 to-teal-700', icon: 'fa-mug-hot', label: 'Istirahat 1', text: 'Waktu Istirahat Pertama telah tiba. manfaatkan waktu dengan sebaik-baiknya', chime: 'dingdong' },
+            { id: 3, color: 'from-amber-500 to-orange-600', icon: 'fa-utensils', label: 'Makan Gratis (MBG)', text: 'Saatnya MBG. MBG Makan Bergizi Gratis', chime: 'tingtong' },
+            { id: 4, color: 'from-cyan-600 to-blue-700', icon: 'fa-book-open', label: 'Masuk Kembali', text: 'Masuk Kembali. selamat belajar dan tetap semangat', chime: 'kring' },
+            { id: 5, color: 'from-pink-500 to-rose-600', icon: 'fa-face-smile', label: 'Istirahat 2', text: 'Saatnya Istirahat Kedua. tetap bahagia dan jangan lupa senyum semangatnya.', chime: 'airport3' },
+            { id: 6, color: 'from-purple-600 to-indigo-800', icon: 'fa-house-user', label: 'Pulang Sekolah', text: 'Pelajaran Telah Selesai. Waktunya pulang, Ayah dan Ibu menunggu di rumah dan hati-hati dijalan', chime: 'dingdong' },
+            { id: 7, color: 'from-violet-600 to-purple-800', icon: 'fa-users', label: 'Kumpul Lapangan', text: 'Murid murid diharapkan kumpul dilapangan segera mungkin.', chime: 'hotelbell' },
+            { id: 8, color: 'from-teal-600 to-emerald-800', icon: 'fa-mosque', label: 'Shalat Zuhur', text: 'Saatnya persiapan Shalat Zuhur Berjamaan. Murid Kelas 4 sampai 6 diharapkan segera ke Musola Sekolah.', chime: 'westminster' },
             { id: 9, color: 'from-sky-500 to-indigo-600', icon: 'fa-hands-wash', label: 'Kebersihan', text: 'Kebersihan Sebagian daripada Iman. jadi jagalah kebersihan diri, lingkungan dan keluarga', chime: 'tingtong' },
             { id: 10, color: 'from-rose-600 to-red-700', icon: 'fa-triangle-exclamation', label: 'Alarm Darurat', text: 'Perhatian! Ini adalah bel alarm darurat sekolah. Seluruh murid dan guru harap tetap tenang dan bersiap mengikuti arahan.', chime: 'siren' }
         ];
@@ -777,6 +834,12 @@
                 saveState();
             }
 
+            // Upgrade old placeholder logo automatically to the official SDN Batu Ampar logo
+            if (!state.schoolLogo || state.schoolLogo.includes('placehold.co')) {
+                state.schoolLogo = DEFAULT_LOGO;
+                saveState();
+            }
+
             if (!state.manualButtons || state.manualButtons.length === 0) {
                 state.manualButtons = defaultManualButtons;
                 saveState();
@@ -819,92 +882,177 @@
             showToast(`Memutar variasi nada: ${type.toUpperCase()}`, "bell");
         }
 
-        // Rich Harmonic Chime & Bell Synthesizer (Returns duration in ms)
+        // Rich Harmonic Chime & Bell Synthesizer (Based on Desk Bell, 4-Note Airport Chime, Electric School Bell & Variations)
         function playChimeSound(type) {
             const ctx = getAudioContext();
             const now = ctx.currentTime;
 
             if (type === 'tingtong') {
-                // Crystal Resonant 2-Tone Chime (E5 -> C5 with harmonic shimmer)
-                playBellNote(ctx, 659.25, now, 1.1, 0.55);        // E5
-                playBellNote(ctx, 523.25, now + 0.65, 1.5, 0.60); // C5
-                return 2100;
+                // 1. Desk Service Bell (Lonceng Meja Resepsionis "Ting!" Jernih & Bergema)
+                playDeskBellStrike(ctx, 1318.51, now, 1.15, 0.65); // E6 bright metallic ring
+                return 650;
             } 
             else if (type === 'dingdong') {
-                // Airport / Station 4-Note Harmonic Chime (C5 - E5 - G5 - C6)
-                playBellNote(ctx, 523.25, now, 0.7, 0.45);         // C5
-                playBellNote(ctx, 659.25, now + 0.35, 0.7, 0.45);  // E5
-                playBellNote(ctx, 783.99, now + 0.70, 0.7, 0.45);  // G5
-                playBellNote(ctx, 1046.50, now + 1.05, 1.6, 0.55); // C6
-                return 2500;
-            }
-            else if (type === 'westminster') {
-                // Classic School Clock Tower Chime (E4 - C4 - D4 - G3)
-                playBellNote(ctx, 329.63, now, 0.85, 0.55);        // E4
-                playBellNote(ctx, 261.63, now + 0.55, 0.85, 0.55); // C4
-                playBellNote(ctx, 293.66, now + 1.10, 0.85, 0.55); // D4
-                playBellNote(ctx, 196.00, now + 1.65, 1.80, 0.65); // G3
-                return 3200;
-            }
-            else if (type === 'xylophone') {
-                // Cheerful Elementary School Xylophone Arpeggio
-                const notes = [523.25, 659.25, 783.99, 1046.50, 783.99, 1046.50];
-                const times = [0, 0.16, 0.32, 0.48, 0.70, 0.88];
-                notes.forEach((freq, idx) => {
-                    playXyloNote(ctx, freq, now + times[idx], 0.45);
-                });
-                return 1700;
+                // 2. Classic 4-Note Airport / Public Announcement Chime (G4 - C5 - E5 - G5)
+                playBellNote(ctx, 392.00, now, 0.55, 0.50);         // G4
+                playBellNote(ctx, 523.25, now + 0.18, 0.55, 0.50);  // C5
+                playBellNote(ctx, 659.25, now + 0.36, 0.55, 0.50);  // E5
+                playBellNote(ctx, 783.99, now + 0.54, 0.95, 0.60);  // G5
+                return 900;
             }
             else if (type === 'kring') {
-                // Realistic Electric School Bell Hammer Ringing
-                for (let i = 0; i < 36; i++) {
-                    const t = now + (i * 0.055);
-                    playMetallicStrike(ctx, 1180 + (i % 2 === 0 ? 90 : -40), t, 0.07);
+                // 3. Electric School Bell (Lonceng Listrik Sekolah Klasik - Dering Cepat & Nyaring)
+                for (let i = 0; i < 20; i++) {
+                    const t = now + (i * 0.045);
+                    playElectricBellHammer(ctx, 1480 + (i % 2 === 0 ? 75 : -45), t, 0.06);
                 }
-                return 2200;
-            } 
-            else if (type === 'whistle') {
-                // Sports / Assembly Referee Pea-Whistle with Trill Modulation
-                playWhistleTrill(ctx, now, 0.35);
-                playWhistleTrill(ctx, now + 0.48, 0.65);
-                return 1400;
+                return 880;
+            }
+            else if (type === 'airport3') {
+                // 4. 3-Note Public Information Chime (C5 - E5 - G5)
+                playBellNote(ctx, 523.25, now, 0.55, 0.50);         // C5
+                playBellNote(ctx, 659.25, now + 0.22, 0.55, 0.50);  // E5
+                playBellNote(ctx, 783.99, now + 0.44, 0.90, 0.58);  // G5
+                return 820;
+            }
+            else if (type === 'hotelbell') {
+                // 5. Double Receptionist Desk Bell ("Ting! Ting!" - Cepat & Ramah)
+                playDeskBellStrike(ctx, 1318.51, now, 0.70, 0.60);
+                playDeskBellStrike(ctx, 1318.51, now + 0.26, 0.95, 0.65);
+                return 750;
+            }
+            else if (type === 'westminster') {
+                // 6. Classic School Clock Tower Chime (E4 - C4 - D4 - G3)
+                playBellNote(ctx, 329.63, now, 0.6, 0.55);          // E4
+                playBellNote(ctx, 261.63, now + 0.30, 0.6, 0.55);   // C4
+                playBellNote(ctx, 293.66, now + 0.60, 0.6, 0.55);   // D4
+                playBellNote(ctx, 196.00, now + 0.90, 0.95, 0.65);  // G3
+                return 1250;
+            }
+            else if (type === 'xylophone') {
+                // 7. Cheerful Elementary School Xylophone Arpeggio
+                const notes = [523.25, 659.25, 783.99, 1046.50, 783.99, 1046.50];
+                const times = [0, 0.11, 0.22, 0.33, 0.46, 0.58];
+                notes.forEach((freq, idx) => {
+                    playXyloNote(ctx, freq, now + times[idx], 0.32);
+                });
+                return 720;
+            }
+            else if (type === 'trumpet') {
+                // 8. Ceremonial Brass Trumpet Fanfare (C5 - C5 - E5 - G5 - C6)
+                const fanfare = [
+                    { freq: 523.25, start: 0.00, dur: 0.18 },
+                    { freq: 523.25, start: 0.20, dur: 0.18 },
+                    { freq: 659.25, start: 0.40, dur: 0.20 },
+                    { freq: 783.99, start: 0.62, dur: 0.22 },
+                    { freq: 1046.50, start: 0.86, dur: 0.70 }
+                ];
+                fanfare.forEach(n => {
+                    playTrumpetNote(ctx, n.freq, now + n.start, n.dur);
+                });
+                return 1200;
+            }
+            else if (type === 'orchestra') {
+                // 9. Grand Symphonic Orchestra Chord Progression
+                [261.63, 329.63, 392.00, 523.25].forEach(f => playOrchestraStringNote(ctx, f, now, 0.60, 0.14));
+                [261.63, 349.23, 440.00, 698.46].forEach(f => playOrchestraStringNote(ctx, f, now + 0.50, 0.60, 0.15));
+                [130.81, 261.63, 329.63, 392.00, 523.25, 659.25, 1046.50].forEach(f => {
+                    playOrchestraStringNote(ctx, f, now + 1.00, 1.10, 0.14);
+                });
+                playTrumpetNote(ctx, 1046.50, now + 1.02, 0.90, 0.28);
+                return 1550;
             }
             else if (type === 'siren') {
-                // Emergency Hi-Lo Alarm Siren
-                for (let i = 0; i < 4; i++) {
-                    const base = now + (i * 0.6);
-                    playSirenSweep(ctx, 780, 980, base, 0.3);
-                    playSirenSweep(ctx, 980, 780, base + 0.3, 0.3);
+                // 10. Emergency Hi-Lo Alarm Siren
+                for (let i = 0; i < 2; i++) {
+                    const base = now + (i * 0.44);
+                    playSirenSweep(ctx, 780, 980, base, 0.22);
+                    playSirenSweep(ctx, 980, 780, base + 0.22, 0.22);
                 }
-                return 2500;
+                return 900;
             }
-            return 1800;
+            return 750;
         }
 
-        // Rich Bell Synthesis (Fundamental + Octave + Fifth Overtones)
-        function playBellNote(ctx, freq, startTime, duration, volume = 0.5) {
-            const harmonics = [
-                { ratio: 1, gain: 1.0, decay: duration },
-                { ratio: 2, gain: 0.45, decay: duration * 0.75 },
-                { ratio: 3, gain: 0.20, decay: duration * 0.5 },
-                { ratio: 4.2, gain: 0.10, decay: duration * 0.3 }
+        // Realistic Metallic Desk Bell Strike (Harmonic Inharmonic Overtones for Brass Dome Resonance)
+        function playDeskBellStrike(ctx, baseFreq, startTime, duration, volume = 0.6) {
+            const partials = [
+                { ratio: 1.0, amp: 1.0, decay: duration },
+                { ratio: 2.0, amp: 0.45, decay: duration * 0.75 },
+                { ratio: 2.76, amp: 0.30, decay: duration * 0.45 },
+                { ratio: 4.18, amp: 0.18, decay: duration * 0.25 }
             ];
 
-            harmonics.forEach(h => {
+            partials.forEach(p => {
                 const osc = ctx.createOscillator();
                 const gain = ctx.createGain();
                 osc.type = 'sine';
-                osc.frequency.setValueAtTime(freq * h.ratio, startTime);
+                osc.frequency.setValueAtTime(baseFreq * p.ratio, startTime);
 
-                // Crisp attack + natural bell decay
                 gain.gain.setValueAtTime(0.001, startTime);
-                gain.gain.linearRampToValueAtTime(volume * h.gain, startTime + 0.015);
-                gain.gain.exponentialRampToValueAtTime(0.0008, startTime + h.decay);
+                gain.gain.linearRampToValueAtTime(volume * p.amp, startTime + 0.005);
+                gain.gain.exponentialRampToValueAtTime(0.0005, startTime + p.decay);
 
                 osc.connect(gain);
                 gain.connect(ctx.destination);
                 osc.start(startTime);
-                osc.stop(startTime + h.decay + 0.05);
+                osc.stop(startTime + p.decay + 0.05);
+            });
+        }
+
+        // Realistic Electric School Bell Hammer Strike (Brass Dome + Clapper Vibration)
+        function playElectricBellHammer(ctx, freq, startTime, duration) {
+            const osc1 = ctx.createOscillator();
+            const osc2 = ctx.createOscillator();
+            const osc3 = ctx.createOscillator();
+            const gain = ctx.createGain();
+
+            osc1.type = 'triangle';
+            osc1.frequency.setValueAtTime(freq, startTime);
+            osc2.type = 'sine';
+            osc2.frequency.setValueAtTime(freq * 1.52, startTime);
+            osc3.type = 'sine';
+            osc3.frequency.setValueAtTime(freq * 2.34, startTime);
+
+            gain.gain.setValueAtTime(0.001, startTime);
+            gain.gain.linearRampToValueAtTime(0.32, startTime + 0.004);
+            gain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
+
+            osc1.connect(gain);
+            osc2.connect(gain);
+            osc3.connect(gain);
+            gain.connect(ctx.destination);
+
+            osc1.start(startTime);
+            osc2.start(startTime);
+            osc3.start(startTime);
+            osc1.stop(startTime + duration);
+            osc2.stop(startTime + duration);
+            osc3.stop(startTime + duration);
+        }
+
+        // Crystal Resonant Bell Note with Harmonic Overtones
+        function playBellNote(ctx, freq, startTime, duration, volume = 0.5) {
+            const partials = [
+                { ratio: 1.0, amp: 1.0, decay: duration },
+                { ratio: 2.0, amp: 0.38, decay: duration * 0.65 },
+                { ratio: 3.0, amp: 0.16, decay: duration * 0.4 }
+            ];
+
+            partials.forEach(p => {
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(freq * p.ratio, startTime);
+
+                gain.gain.setValueAtTime(0.001, startTime);
+                gain.gain.linearRampToValueAtTime(volume * p.amp, startTime + 0.015);
+                gain.gain.exponentialRampToValueAtTime(0.0008, startTime + p.decay);
+
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start(startTime);
+                osc.stop(startTime + p.decay + 0.05);
             });
         }
 
@@ -934,59 +1082,78 @@
             overtone.stop(startTime + duration);
         }
 
-        // Metallic Bell Hammer Strike
-        function playMetallicStrike(ctx, freq, startTime, duration) {
+        // Ceremonial Brass Trumpet Synthesis (Filtered Sawtooth + Brass Attack Swell)
+        function playTrumpetNote(ctx, freq, startTime, duration, volume = 0.42) {
             const osc1 = ctx.createOscillator();
             const osc2 = ctx.createOscillator();
+            const filter = ctx.createBiquadFilter();
             const gain = ctx.createGain();
+            const vibrato = ctx.createOscillator();
+            const vibratoGain = ctx.createGain();
 
-            osc1.type = 'square';
+            osc1.type = 'sawtooth';
             osc1.frequency.setValueAtTime(freq, startTime);
-            osc2.type = 'sine';
-            osc2.frequency.setValueAtTime(freq * 1.48, startTime);
 
-            gain.gain.setValueAtTime(0.22, startTime);
+            osc2.type = 'sawtooth';
+            osc2.frequency.setValueAtTime(freq * 1.003, startTime);
+
+            vibrato.type = 'sine';
+            vibrato.frequency.setValueAtTime(5.5, startTime);
+            vibratoGain.gain.setValueAtTime(3.5, startTime);
+            vibrato.connect(vibratoGain);
+            vibratoGain.connect(osc1.frequency);
+
+            filter.type = 'lowpass';
+            filter.Q.setValueAtTime(2.5, startTime);
+            filter.frequency.setValueAtTime(freq * 1.5, startTime);
+            filter.frequency.exponentialRampToValueAtTime(freq * 5.5, startTime + 0.08);
+            filter.frequency.exponentialRampToValueAtTime(freq * 3.5, startTime + duration);
+
+            gain.gain.setValueAtTime(0.001, startTime);
+            gain.gain.linearRampToValueAtTime(volume, startTime + 0.045);
+            gain.gain.setValueAtTime(volume * 0.9, startTime + duration - 0.08);
             gain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
 
-            osc1.connect(gain);
-            osc2.connect(gain);
+            osc1.connect(filter);
+            osc2.connect(filter);
+            filter.connect(gain);
             gain.connect(ctx.destination);
 
             osc1.start(startTime);
             osc2.start(startTime);
-            osc1.stop(startTime + duration);
-            osc2.stop(startTime + duration);
+            vibrato.start(startTime);
+
+            osc1.stop(startTime + duration + 0.02);
+            osc2.stop(startTime + duration + 0.02);
+            vibrato.stop(startTime + duration + 0.02);
         }
 
-        // Whistle with Rapid LFO Trill
-        function playWhistleTrill(ctx, startTime, duration) {
-            const osc = ctx.createOscillator();
-            const lfo = ctx.createOscillator();
-            const lfoGain = ctx.createGain();
-            const mainGain = ctx.createGain();
+        // Symphonic Orchestra String Section Synthesis
+        function playOrchestraStringNote(ctx, freq, startTime, duration, volume = 0.15) {
+            const detunes = [-6, 0, 6];
+            const filter = ctx.createBiquadFilter();
+            const gain = ctx.createGain();
 
-            osc.type = 'sine';
-            osc.frequency.setValueAtTime(2650, startTime);
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(2200, startTime);
 
-            lfo.type = 'sine';
-            lfo.frequency.setValueAtTime(38, startTime); // Pea-whistle trill speed
-            lfoGain.gain.setValueAtTime(140, startTime);
+            gain.gain.setValueAtTime(0.001, startTime);
+            gain.gain.linearRampToValueAtTime(volume, startTime + Math.min(0.28, duration * 0.3));
+            gain.gain.setValueAtTime(volume * 0.85, startTime + duration * 0.7);
+            gain.gain.exponentialRampToValueAtTime(0.0008, startTime + duration);
 
-            lfo.connect(lfoGain);
-            lfoGain.connect(osc.frequency);
+            filter.connect(gain);
+            gain.connect(ctx.destination);
 
-            mainGain.gain.setValueAtTime(0.001, startTime);
-            mainGain.gain.linearRampToValueAtTime(0.45, startTime + 0.02);
-            mainGain.gain.setValueAtTime(0.45, startTime + duration - 0.05);
-            mainGain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
-
-            osc.connect(mainGain);
-            mainGain.connect(ctx.destination);
-
-            osc.start(startTime);
-            lfo.start(startTime);
-            osc.stop(startTime + duration);
-            lfo.stop(startTime + duration);
+            detunes.forEach(cents => {
+                const osc = ctx.createOscillator();
+                osc.type = 'sawtooth';
+                osc.frequency.setValueAtTime(freq, startTime);
+                osc.detune.setValueAtTime(cents, startTime);
+                osc.connect(filter);
+                osc.start(startTime);
+                osc.stop(startTime + duration + 0.05);
+            });
         }
 
         // Emergency Siren Frequency Sweep
@@ -1009,25 +1176,69 @@
             osc.stop(startTime + duration);
         }
 
-        function triggerBellSequence(chimeType, speechBody, labelInfo = "Bel Sekolah") {
-            const chimeDurationMs = playChimeSound(chimeType);
+        async function triggerBellSequence(chimeType, speechBody, labelInfo = "Bel Sekolah") {
+            stopAudioImmediate();
+            playChimeSound(chimeType);
+            const startTime = Date.now();
+            const targetDelayMs = 1000; // Tepat 1 detik jeda antara bel awal dan suara manusia
 
             // Display active banner
             const banner = document.getElementById('activeRingingBanner');
             const label = document.getElementById('activeBellLabel');
+            const badge = document.getElementById('speechEngineStatusBadge');
             if (banner && label) {
                 label.innerText = labelInfo;
                 banner.classList.remove('hidden');
             }
 
-            // Speak right after chime finishes resonating
+            const prefix = document.getElementById('sentencePrefix')?.value || state.prefixSentence;
+            const fullText = `${prefix} ${speechBody}`;
+
+            // Pre-fetch AI audio concurrently while the 1-second bell plays
+            let prefetchedAudioUrl = null;
+            if (state.useGeminiTts !== false) {
+                if (badge) {
+                    badge.innerHTML = `<i class="fa-solid fa-bell"></i> BEL BERBUNYI (1 DETIK)...`;
+                }
+                try {
+                    prefetchedAudioUrl = await fetchGeminiAiSpeech(fullText, state.aiVoicePersona);
+                } catch (err) {
+                    console.warn("AI Voice prefetch failed, will fallback to local TTS", err);
+                }
+            }
+
+            // Ensure exact 1-second (1000ms) gap from the start of the bell
+            const elapsed = Date.now() - startTime;
+            const remainingWait = Math.max(0, targetDelayMs - elapsed);
+
             setTimeout(() => {
-                const prefix = document.getElementById('sentencePrefix')?.value || state.prefixSentence;
-                const fullText = `${prefix} ${speechBody}`;
-                speakText(fullText, () => {
-                    if (banner) banner.classList.add('hidden');
-                });
-            }, chimeDurationMs);
+                if (prefetchedAudioUrl) {
+                    playPreparedAudioUrl(prefetchedAudioUrl, () => {
+                        if (banner) banner.classList.add('hidden');
+                    });
+                } else {
+                    speakText(fullText, () => {
+                        if (banner) banner.classList.add('hidden');
+                    });
+                }
+            }, remainingWait);
+        }
+
+        function playPreparedAudioUrl(audioWavUrl, onEndCallback = null) {
+            const badge = document.getElementById('speechEngineStatusBadge');
+            if (badge) {
+                badge.innerHTML = `<i class="fa-solid fa-wand-magic-sparkles"></i> SUARA MANUSIA REALISTIS BERBUNYI (${state.aiVoicePersona})`;
+            }
+            activeAudioElement = new Audio(audioWavUrl);
+            activeAudioElement.onended = () => {
+                if (onEndCallback) onEndCallback();
+            };
+            activeAudioElement.onerror = () => {
+                if (onEndCallback) onEndCallback();
+            };
+            activeAudioElement.play().catch(() => {
+                if (onEndCallback) onEndCallback();
+            });
         }
 
         // Gemini AI TTS - Fetch Realistic Adult Human Audio (PCM16 to WAV)
